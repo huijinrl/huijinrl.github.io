@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hui Jin | Academic Homepage</title>
-  <meta name="description" content="Hui Jin is a master's student at the University of Alberta, interested in reinforcement learning algorithms and theory.">
+  <meta name="description" content="Hui Jin is a master's student at the University of Alberta, working on reinforcement learning methods that turn more computation into better performance.">
 
   <style>
     :root {
@@ -162,6 +162,18 @@
       margin-top: 12px;
     }
 
+    .site-footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    .site-footer p {
+      margin: 0;
+    }
+
     @media (max-width: 520px) {
       main {
         padding: 40px 20px;
@@ -171,7 +183,8 @@
         font-size: 2rem;
       }
 
-      .publications {
+      .publications,
+      .site-footer {
         margin-top: 44px;
       }
     }
@@ -209,7 +222,15 @@
         </p>
 
         <p>
-          My research interests lie in reinforcement learning algorithms and theory.
+          My current research focuses on reinforcement learning methods that
+          turn more computation into better performance. This includes
+          scalable RL and auxiliary objectives that guide policy training.
+          Such methods can improve baselines that already work reasonably
+          well, or solve hard tasks where existing methods still make little
+          progress; I am currently more interested in the latter.
+        </p>
+
+        <p>
           Feel free to <a href="mailto:hjin9@ualberta.ca">contact me</a>
           if you are interested in collaborating!
         </p>
@@ -343,6 +364,13 @@
         </div>
       </article>
     </section>
+
+    <footer class="site-footer">
+      <p>
+        Last modified:
+        <time datetime="2026-12-18">December 18, 2026</time>
+      </p>
+    </footer>
   </main>
 </body>
 </html>
